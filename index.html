@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>কোডের বাংলা — Programming term সহজ বাংলায়</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0f172a;color:#e2e8f0}
+main{max-width:760px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:32px;margin:8px 0} .sub{color:#94a3b8}
+input{width:100%;box-sizing:border-box;padding:14px;border-radius:12px;border:1px solid #334155;background:#1e293b;color:#fff;font-size:17px;margin:18px 0}
+.card{background:#1e293b;border:1px solid #334155;border-radius:14px;padding:16px;margin:12px 0}
+.card b{font-size:19px;color:#4ade80} .bn{color:#facc15}
+code{display:block;background:#020617;padding:10px;border-radius:8px;overflow-x:auto;color:#7dd3fc}
+footer{color:#64748b;text-align:center;margin-top:30px}
+</style>
+</head>
+<body>
+<main>
+<h1>কোডের বাংলা</h1>
+<p class="sub">Programming term সহজ বাংলায়, উদাহরণসহ। Abdul Ahad-এর open-source project — তুমিও একটা term যোগ করে contributor হতে পারো।</p>
+<input id="q" placeholder="Term খুঁজো… যেমন: loop, API, চলক">
+<div id="list"></div>
+<footer>MIT License · Made by Abdul Ahad</footer>
+</main>
+<script>
+let terms=[];
+fetch('data/terms.json').then(r=>r.json()).then(d=>{terms=d;show('');});
+function show(q){
+  q=q.toLowerCase();
+  document.getElementById('list').innerHTML=terms
+    .filter(t=>(t.term+t.bangla+t.explain).toLowerCase().includes(q))
+    .map(t=>`<div class="card"><b>${t.term}</b> <span class="bn">— ${t.bangla}</span><p>${t.explain}</p><code>${t.example.replace(/</g,'&lt;')}</code></div>`)
+    .join('')||'<p>পাওয়া যায়নি। এই term-টা তুমিই যোগ করো!</p>';
+}
+document.getElementById('q').addEventListener('input',e=>show(e.target.value));
+</script>
+</body>
+</html>

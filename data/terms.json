@@ -1,0 +1,212 @@
+[
+  {
+    "term": "Variable",
+    "bangla": "চলক",
+    "explain": "নাম দেওয়া বাক্স, যেখানে মান রাখা হয় আর বদলানো যায়।",
+    "example": "let boyosh = 23;",
+    "category": "basic"
+  },
+  {
+    "term": "Function",
+    "bangla": "কাজের ব্লক",
+    "explain": "একবার লিখে বারবার ডাকা যায় এমন code-এর টুকরো।",
+    "example": "function jog(a,b){ return a+b; }",
+    "category": "basic"
+  },
+  {
+    "term": "Loop",
+    "bangla": "ঘূর্ণন / বারবার করা",
+    "explain": "একই কাজ বারবার করানো।",
+    "example": "for(let i=0;i<5;i++){ console.log(i); }",
+    "category": "basic"
+  },
+  {
+    "term": "Array",
+    "bangla": "তালিকা",
+    "explain": "অনেক মান একসাথে সাজিয়ে রাখা।",
+    "example": "let fol = ['আম','কলা','লিচু'];",
+    "category": "basic"
+  },
+  {
+    "term": "Object",
+    "bangla": "জিনিসের তথ্য",
+    "explain": "নাম-মান জোড়া দিয়ে একটা জিনিসের সব তথ্য রাখা।",
+    "example": "let manush = {naam:'Ahad', boyosh:23};",
+    "category": "basic"
+  },
+  {
+    "term": "Condition",
+    "bangla": "শর্ত",
+    "explain": "যদি এমন হয় তবে ওটা, নাহলে অন্যটা।",
+    "example": "if(boyosh>=18){ console.log('প্রাপ্তবয়স্ক'); }",
+    "category": "basic"
+  },
+  {
+    "term": "String",
+    "bangla": "লেখা / টেক্সট",
+    "explain": "অক্ষর দিয়ে বানানো মান, কোটেশনের ভিতরে থাকে।",
+    "example": "let naam = 'Abdul Ahad';",
+    "category": "basic"
+  },
+  {
+    "term": "Boolean",
+    "bangla": "সত্য/মিথ্যা",
+    "explain": "শুধু দুইটা মান: true অথবা false।",
+    "example": "let pass = true;",
+    "category": "basic"
+  },
+  {
+    "term": "Bug",
+    "bangla": "ভুল / ত্রুটি",
+    "explain": "Code-এ ভুল, যার কারণে ঠিকমতো চলে না।",
+    "example": "// bug: jog(2,3) দিলে 6 আসছে",
+    "category": "basic"
+  },
+  {
+    "term": "Debug",
+    "bangla": "ভুল খোঁজা",
+    "explain": "Bug খুঁজে বের করে ঠিক করা।",
+    "example": "console.log(maan); // মান দেখে ভুল খোঁজা",
+    "category": "basic"
+  },
+  {
+    "term": "API",
+    "bangla": "যোগাযোগের দরজা",
+    "explain": "দুইটা software-এর মধ্যে কথা বলার নিয়ম।",
+    "example": "fetch('https://api.example.com/data')",
+    "category": "web"
+  },
+  {
+    "term": "Server",
+    "bangla": "সেবা দেওয়ার computer",
+    "explain": "যে computer অন্যের অনুরোধে data/website পাঠায়।",
+    "example": "// server request পেলে response দেয়",
+    "category": "web"
+  },
+  {
+    "term": "Client",
+    "bangla": "সেবা নেওয়ার দিক",
+    "explain": "Browser/app, যেটা server-এর কাছে চায়।",
+    "example": "// তোমার browser হলো client",
+    "category": "web"
+  },
+  {
+    "term": "Database",
+    "bangla": "তথ্যের গুদাম",
+    "explain": "সাজিয়ে তথ্য রাখা আর খুঁজে পাওয়ার জায়গা।",
+    "example": "SELECT * FROM users;",
+    "category": "web"
+  },
+  {
+    "term": "Frontend",
+    "bangla": "সামনে যা দেখা যায়",
+    "explain": "Website-এর যে অংশ user দেখে আর ছোঁয়।",
+    "example": "<button>Click</button>",
+    "category": "web"
+  },
+  {
+    "term": "Backend",
+    "bangla": "পেছনের কাজ",
+    "explain": "Server-এ চলা logic, user দেখে না।",
+    "example": "// login check backend-এ হয়",
+    "category": "web"
+  },
+  {
+    "term": "HTML",
+    "bangla": "Website-এর কাঠামো",
+    "explain": "Page-এ কী কী থাকবে তা বলে।",
+    "example": "<h1>সালাম</h1>",
+    "category": "web"
+  },
+  {
+    "term": "CSS",
+    "bangla": "সাজসজ্জা",
+    "explain": "রঙ, আকার, জায়গা — দেখতে কেমন হবে।",
+    "example": "h1{ color: green; }",
+    "category": "web"
+  },
+  {
+    "term": "JavaScript",
+    "bangla": "Website-এর প্রাণ",
+    "explain": "Click, হিসাব, নড়াচড়া — সব কাজ করায়।",
+    "example": "alert('হ্যালো!');",
+    "category": "web"
+  },
+  {
+    "term": "Git",
+    "bangla": "পরিবর্তনের হিসাব",
+    "explain": "Code-এর প্রতিটা বদল মনে রাখে, আগের অবস্থায় ফেরা যায়।",
+    "example": "git commit -m 'first'",
+    "category": "tools"
+  },
+  {
+    "term": "GitHub",
+    "bangla": "Code রাখার জায়গা",
+    "explain": "Git repo online রাখা আর মিলে কাজ করার site।",
+    "example": "// github.com-এ repo থাকে",
+    "category": "tools"
+  },
+  {
+    "term": "Repository",
+    "bangla": "Project-এর ফোল্ডার",
+    "explain": "একটা project-এর সব file এক জায়গায়।",
+    "example": "// repo = repository-র ছোট নাম",
+    "category": "tools"
+  },
+  {
+    "term": "Commit",
+    "bangla": "সংরক্ষণ করা বদল",
+    "explain": "একগুচ্ছ পরিবর্তন নাম দিয়ে জমা দেওয়া।",
+    "example": "git commit -m 'Add login'",
+    "category": "tools"
+  },
+  {
+    "term": "Branch",
+    "bangla": "আলাদা ডাল",
+    "explain": "মূল code না ছুঁয়ে আলাদা লাইনে কাজ করা।",
+    "example": "git branch feature-login",
+    "category": "tools"
+  },
+  {
+    "term": "Pull Request",
+    "bangla": "মেলানোর অনুরোধ",
+    "explain": "আমার বদল মূল code-এ মেলাও — এই অনুরোধ।",
+    "example": "// GitHub-এ PR খুলতে হয়",
+    "category": "tools"
+  },
+  {
+    "term": "Merge",
+    "bangla": "মেলানো",
+    "explain": "দুই branch-এর code এক করা।",
+    "example": "git merge feature-login",
+    "category": "tools"
+  },
+  {
+    "term": "Open Source",
+    "bangla": "খোলা code",
+    "explain": "সবাই দেখতে, ব্যবহার আর উন্নত করতে পারে এমন code।",
+    "example": "// MIT license মানে free ব্যবহার",
+    "category": "tools"
+  },
+  {
+    "term": "License",
+    "bangla": "ব্যবহারের অনুমতি",
+    "explain": "Code কে কীভাবে ব্যবহার করতে পারবে তার নিয়ম।",
+    "example": "// MIT, GPL ইত্যাদি",
+    "category": "tools"
+  },
+  {
+    "term": "Framework",
+    "bangla": "তৈরি কাঠামো",
+    "explain": "আগে বানানো ভিত্তি, তার উপর দ্রুত app বানানো যায়।",
+    "example": "// React, Laravel ইত্যাদি",
+    "category": "web"
+  },
+  {
+    "term": "Deploy",
+    "bangla": "Live করা",
+    "explain": "বানানো জিনিস সবার ব্যবহারের জন্য online তোলা।",
+    "example": "// site deploy হলে link-এ খোলে",
+    "category": "web"
+  }
+]
